@@ -1,4 +1,4 @@
-# Hello, exchange
+# Hello, this is exchance world 🌍
 
 <div align="center">
 
@@ -15,11 +15,12 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white" height="40"/>
   <img src="https://img.shields.io/badge/C-%2300599C.svg?style=flat-square&logo=c&logoColor=white" height="40"/>
+  <img src="https://img.shields.io/badge/Python-3776AB.svg?style=flat-square&logo=python&logoColor=white" height="40"/>
   <img src="https://img.shields.io/badge/Notepad-%230078D4.svg?style=flat-square&logo=windows&logoColor=white" height="40"/>
 </p>
 
 ### Development environments that I use:
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,idea,pycharm,clion,reddit&perline=6" />
+  <img src="https://skillicons.dev/icons?i=vscode,idea,pycharm,clion,docker,reddit&perline=6" />
 </p>
