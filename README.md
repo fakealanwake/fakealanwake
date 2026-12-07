@@ -8,6 +8,9 @@
 
 <div align="center">
   <a href="https://t.me/fameperson"><img src="https://img.shields.io/badge/-fameperson-%231DA1F2?style=flat-square&logo=telegram&logoColor=ffffff" height="25"/></a>
+  <a href="https://github.com/fakealanwake"><img src="https://img.shields.io/badge/-fakealanwake-%23181717?style=flat-square&logo=github&logoColor=ffffff" height="25"/></a>
+  <a href="https://discord.com/users/690163348007944264"><img src="https://img.shields.io/badge/-Discord-%235865F2?style=flat-square&logo=discord&logoColor=ffffff" height="25"/></a>
+  <a href="https://www.reddit.com/user/Exachance/"><img src="https://img.shields.io/badge/-Exachance-%23FF4500?style=flat-square&logo=reddit&logoColor=ffffff" height="25"/></a>
 </div>
 
 ## Languages and tools
